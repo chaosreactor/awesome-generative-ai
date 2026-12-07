@@ -95,6 +95,7 @@ An awesome list of low- and no-code generative AI resources.
 
 * [Bearly AI](https://bearly.ai/) - Summarize and query articles and text
 * [My Mind](https://mymind.com/) - AI-powered bookmark manager
+* [Name in Tune](https://nameintune.com/) - Personalized English song gifts with editable lyrics, paid recordings, and a private gift page.
 * [Replika](https://replika.com) - AI companion
 * [Rewind](https://www.rewind.ai/) - The search engine for your life
 
