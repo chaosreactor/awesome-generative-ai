@@ -97,6 +97,7 @@ An awesome list of low- and no-code generative AI resources.
 * [My Mind](https://mymind.com/) - AI-powered bookmark manager
 * [Replika](https://replika.com) - AI companion
 * [Rewind](https://www.rewind.ai/) - The search engine for your life
+* [TTSKit](https://ttskit.com/) - Free local browser text-to-speech and pay-once 43-language voice studio
 
 ## 🗃 Content
 
