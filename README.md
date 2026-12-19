@@ -33,6 +33,7 @@ An awesome list of low- and no-code generative AI resources.
 * [Looka](https://looka.com) - AI generated branding
 * [Namelix](https://namelix.com) - Business name generator
 * [Pencil](https://www.trypencil.com/) - Generate optimized ad creative
+* [Momentum AI Managed Agents](https://agents.needmomentum.com) - Managed 24/7 AI operators for lead response, qualification, booking, CRM sync, and operational workflow automation with human approval gates.
 
 ### 🖱 Low-code and no-code builders
 
