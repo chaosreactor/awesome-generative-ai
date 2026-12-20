@@ -86,6 +86,7 @@ An awesome list of low- and no-code generative AI resources.
 * [Lex](https://lex.page/)
 * [Jasper](https://www.jasper.ai/)
 * [Notion AI](https://www.notion.so/product/ai)
+* [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 * [Rytr](https://rytr.me)
 * [Sudowrite](https://www.sudowrite.com/)
 * [Tribescaler](https://tribescaler.com)
