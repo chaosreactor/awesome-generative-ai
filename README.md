@@ -87,6 +87,7 @@ An awesome list of low- and no-code generative AI resources.
 * [Jasper](https://www.jasper.ai/)
 * [Notion AI](https://www.notion.so/product/ai)
 * [Rytr](https://rytr.me)
+* [Seb AI](https://sebaioffical.lovable.app) - Free AI chat, no sign-up, models S1 Mini/S1/S1 Pro/S2/Coder/S3 free, S4/S4.1 premium
 * [Sudowrite](https://www.sudowrite.com/)
 * [Tribescaler](https://tribescaler.com)
 * [Writesonic](https://writesonic.com)
