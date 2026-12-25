@@ -47,6 +47,7 @@ An awesome list of low- and no-code generative AI resources.
 
 ### 🖼 Visual
 
+* [aivd.ai](https://aivd.ai/) - Pay-as-you-go multi-model AI video studio (Seedance 2.6, Kling 4.5, Veo 3.1, HappyWan) with transparent per-second cost calculator
 * [Alpaca](https://www.getalpaca.io/) - AI powered photoshop plugin
 * [Astria](https://www.strmr.com/) - Create fine-tuned DreamBooth models
 * [Autoenhance](https://www.autoenhance.ai) - AI photo editing
