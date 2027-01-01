@@ -76,6 +76,7 @@ An awesome list of low- and no-code generative AI resources.
 * [ProfilePicture.AI](https://www.profilepicture.ai/) - AI generated profile images
 * [Remove BG](https://www.remove.bg/) - Automatically remove the background from an image
 * [Runway](https://runwayml.com/) - AI-assisted video and content creation tool
+* [Veselo AI](https://veselo.ai/en/) - Unified multimodal AI studio and pay-as-you-go API gateway (304 live models: video, image, voice, music, STT, and LLMs) with a remote OAuth 2.1 MCP server
 * [Stable Diffusion PaperCut Model](https://huggingface.co/Fictiverse/Stable_Diffusion_PaperCut_Model) - a fine-uned stable diffusion model for generating images in the paper cut style
 * [Unscreen](https://www.unscreen.com/) - Remove video backgrounds, no green screen required
 
